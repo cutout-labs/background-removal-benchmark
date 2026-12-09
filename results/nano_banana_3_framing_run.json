@@ -1,0 +1,62 @@
+{
+ "A09": {
+  "status_code": 200,
+  "latency_ms": 57789.1,
+  "status": "success",
+  "images_returned": 1,
+  "response": {
+   "status": "completed",
+   "usage": {
+    "total_tokens": 4791,
+    "total_input_tokens": 1144,
+    "input_tokens_by_modality": [
+     {
+      "modality": "image",
+      "tokens": 1120
+     },
+     {
+      "modality": "text",
+      "tokens": 24
+     }
+    ],
+    "total_cached_tokens": 0,
+    "total_output_tokens": 1796,
+    "output_tokens_by_modality": [
+     {
+      "modality": "image",
+      "tokens": 1680
+     }
+    ],
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 1851,
+    "initial_input_tokens": 1144
+   },
+   "created": "2026-12-09T07:22:15Z",
+   "updated": "2026-12-09T07:22:15Z",
+   "service_tier": "standard",
+   "steps": [
+    {
+     "type": "processing_call"
+    },
+    {
+     "type": "processing_result"
+    },
+    {
+     "type": "thought"
+    },
+    {
+     "content": [
+      {
+       "data": "<6873208 base64 chars>",
+       "mime_type": "image/png",
+       "type": "image"
+      }
+     ],
+     "type": "model_output"
+    }
+   ],
+   "object": "interaction",
+   "model": "gemini-nano-banana-3"
+  }
+ }
+}

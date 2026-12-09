@@ -1,0 +1,278 @@
+{
+ "A09": {
+  "status_code": 200,
+  "latency_ms": 22663.6,
+  "status": "success",
+  "images_returned": 1,
+  "response": {
+   "status": "completed",
+   "usage": {
+    "total_tokens": 3397,
+    "total_input_tokens": 1132,
+    "input_tokens_by_modality": [
+     {
+      "modality": "image",
+      "tokens": 1120
+     },
+     {
+      "modality": "text",
+      "tokens": 12
+     }
+    ],
+    "total_cached_tokens": 0,
+    "total_output_tokens": 1680,
+    "output_tokens_by_modality": [
+     {
+      "modality": "image",
+      "tokens": 1680
+     }
+    ],
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 585,
+    "initial_input_tokens": 1132
+   },
+   "created": "2026-12-09T06:11:53Z",
+   "updated": "2026-12-09T06:11:53Z",
+   "service_tier": "standard",
+   "steps": [
+    {
+     "type": "thought"
+    },
+    {
+     "content": [
+      {
+       "data": "<6451840 base64 chars>",
+       "mime_type": "image/png",
+       "type": "image"
+      }
+     ],
+     "type": "model_output"
+    }
+   ],
+   "object": "interaction",
+   "model": "gemini-nano-banana-3"
+  }
+ },
+ "B03": {
+  "status_code": 200,
+  "latency_ms": 22889.1,
+  "status": "success",
+  "images_returned": 1,
+  "response": {
+   "status": "completed",
+   "usage": {
+    "total_tokens": 3555,
+    "total_input_tokens": 1133,
+    "input_tokens_by_modality": [
+     {
+      "modality": "image",
+      "tokens": 1120
+     },
+     {
+      "modality": "text",
+      "tokens": 13
+     }
+    ],
+    "total_cached_tokens": 0,
+    "total_output_tokens": 1680,
+    "output_tokens_by_modality": [
+     {
+      "modality": "image",
+      "tokens": 1680
+     }
+    ],
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 742,
+    "initial_input_tokens": 1133
+   },
+   "created": "2026-12-09T06:12:17Z",
+   "updated": "2026-12-09T06:12:17Z",
+   "service_tier": "standard",
+   "steps": [
+    {
+     "type": "thought"
+    },
+    {
+     "content": [
+      {
+       "data": "<9606968 base64 chars>",
+       "mime_type": "image/png",
+       "type": "image"
+      }
+     ],
+     "type": "model_output"
+    }
+   ],
+   "object": "interaction",
+   "model": "gemini-nano-banana-3"
+  }
+ },
+ "C01": {
+  "status_code": 200,
+  "latency_ms": 24294.5,
+  "status": "success",
+  "images_returned": 1,
+  "response": {
+   "status": "completed",
+   "usage": {
+    "total_tokens": 3195,
+    "total_input_tokens": 1132,
+    "input_tokens_by_modality": [
+     {
+      "modality": "image",
+      "tokens": 1120
+     },
+     {
+      "modality": "text",
+      "tokens": 12
+     }
+    ],
+    "total_cached_tokens": 0,
+    "total_output_tokens": 1680,
+    "output_tokens_by_modality": [
+     {
+      "modality": "image",
+      "tokens": 1680
+     }
+    ],
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 383,
+    "initial_input_tokens": 1132
+   },
+   "created": "2026-12-09T06:12:43Z",
+   "updated": "2026-12-09T06:12:43Z",
+   "service_tier": "standard",
+   "steps": [
+    {
+     "type": "thought"
+    },
+    {
+     "content": [
+      {
+       "data": "<6785636 base64 chars>",
+       "mime_type": "image/png",
+       "type": "image"
+      }
+     ],
+     "type": "model_output"
+    }
+   ],
+   "object": "interaction",
+   "model": "gemini-nano-banana-3"
+  }
+ },
+ "D01": {
+  "status_code": 200,
+  "latency_ms": 22077.2,
+  "status": "success",
+  "images_returned": 1,
+  "response": {
+   "status": "completed",
+   "usage": {
+    "total_tokens": 3479,
+    "total_input_tokens": 1132,
+    "input_tokens_by_modality": [
+     {
+      "modality": "image",
+      "tokens": 1120
+     },
+     {
+      "modality": "text",
+      "tokens": 12
+     }
+    ],
+    "total_cached_tokens": 0,
+    "total_output_tokens": 1815,
+    "output_tokens_by_modality": [
+     {
+      "modality": "image",
+      "tokens": 1680
+     }
+    ],
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 532,
+    "initial_input_tokens": 1132
+   },
+   "created": "2026-12-09T06:13:05Z",
+   "updated": "2026-12-09T06:13:05Z",
+   "service_tier": "standard",
+   "steps": [
+    {
+     "type": "processing_call"
+    },
+    {
+     "type": "processing_result"
+    },
+    {
+     "type": "thought"
+    },
+    {
+     "content": [
+      {
+       "data": "<6953736 base64 chars>",
+       "mime_type": "image/png",
+       "type": "image"
+      }
+     ],
+     "type": "model_output"
+    }
+   ],
+   "object": "interaction",
+   "model": "gemini-nano-banana-3"
+  }
+ },
+ "E03": {
+  "status_code": 200,
+  "latency_ms": 24106.7,
+  "status": "success",
+  "images_returned": 1,
+  "response": {
+   "status": "completed",
+   "usage": {
+    "total_tokens": 3307,
+    "total_input_tokens": 1131,
+    "input_tokens_by_modality": [
+     {
+      "modality": "text",
+      "tokens": 11
+     },
+     {
+      "modality": "image",
+      "tokens": 1120
+     }
+    ],
+    "total_cached_tokens": 0,
+    "total_output_tokens": 1680,
+    "output_tokens_by_modality": [
+     {
+      "modality": "image",
+      "tokens": 1680
+     }
+    ],
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 496,
+    "initial_input_tokens": 1131
+   },
+   "created": "2026-12-09T06:13:28Z",
+   "updated": "2026-12-09T06:13:28Z",
+   "service_tier": "standard",
+   "steps": [
+    {
+     "type": "thought"
+    },
+    {
+     "content": [
+      {
+       "data": "<8524752 base64 chars>",
+       "mime_type": "image/png",
+       "type": "image"
+      }
+     ],
+     "type": "model_output"
+    }
+   ],
+   "object": "interaction",
+   "model": "gemini-nano-banana-3"
+  }
+ }
+}

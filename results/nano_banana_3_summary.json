@@ -1,0 +1,12 @@
+{
+ "photos": 5,
+ "real_alpha": 5,
+ "aspect_kept": 5,
+ "median_latency_s": 22.9,
+ "median_inplace_pct_within_20": 99.9,
+ "median_aligned_pct_within_20": 81.6,
+ "median_bloat_vs_zeroed": 3.8,
+ "total_cost_usd": 0.2821,
+ "cost_per_1000_usd": 56.4,
+ "framing_follow_up_cost_usd": 0.0669
+}

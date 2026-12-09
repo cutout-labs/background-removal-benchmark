@@ -13,11 +13,13 @@ We make [Cutout Labs](https://www.cutoutlabs.com), one of the engines tested. It
 | Real transparent background | **50 of 50** | 0 of 50 | 0 of 50 | **50 of 50** | **50 of 50** |
 | Output size (inputs: 2048 px long side) | **Same as input** | About 1 MP | About 1 MP | About 1.6 MP | About 1.6 MP |
 | Kept the photo's aspect ratio | **50 of 50** | 43 of 50 | **50 of 50** | **50 of 50** | 35 of 50 |
-| Subject pixels close to the original¹ | **100%** | 63% | 87% | 44% | 43% |
+| Subject pixels close to the original¹ | 99.1% | 63% | 87% | 44% | 43% |
 | Median time per image | **5.2 s** | 11.4 s | 11.6 s | 30.2 s | 37.0 s |
 | Price per 1,000 images² | **Free\*** | $39 | $68 | $46 | $50 |
 
-¹ Median share of the subject's pixels within 20 levels (out of 255) of the original photo. Photos that can't be compared are left out: the one where the Cutout Labs cutout was almost empty and, for Gemini 2.5, 7 photos it reframed. See `fidelity.py` and `fidelity_aligned.py`.
+¹ Median share of the subject's pixels within 20 levels (out of 255) of the original photo. Photos that can't be compared are left out: the one where the Cutout Labs cutout was almost empty and, for Gemini 2.5, 7 photos it reframed. See `fidelity.py` and `fidelity_aligned.py`. This measure tolerates small color shifts; no engine, including Cutout Labs, returned byte-identical subject pixels.
+
+*Correction, December 9, 2026: this table originally listed Cutout Labs at 100%. Its measured median, in `results/fidelity_summary.json`, is 99.1%.*
 
 ² Published list prices on November 12, 2026; see `costs.py`.
 
@@ -25,7 +27,22 @@ We make [Cutout Labs](https://www.cutoutlabs.com), one of the engines tested. It
 
 - **Gemini** never returned transparency. It usually painted a gray-and-white checkerboard into an opaque image instead.
 - **GPT** returned real transparency by redrawing the product: labels, lighting, framing, and hidden parts were regenerated, and some details changed.
-- **Cutout Labs** kept the photo's own pixels, and failed outright on some busy scenes and hand-held products (see category F).
+- **Cutout Labs** cut the subject out of the photo instead of redrawing it, at the photo's own size and framing, and failed outright on some busy scenes and hand-held products (see category F).
+
+## December 2026 follow-up: Nano Banana 3
+
+After Google released Nano Banana 3 (`gemini-nano-banana-3`) with native transparent backgrounds, we re-ran 5 of the 50 photos (A09, B03, C01, D01, E03) on December 9, 2026 with the same prompt and `background: "transparent"`, plus one extra call on A09 asking it to keep the original framing.
+
+Write-up: [Nano Banana 3 transparent backgrounds vs. background removal: 5 photos tested](https://www.cutoutlabs.com/blog/nano-banana-3-transparent-cutouts-retest)
+
+| Path | Contents |
+| :--- | :--- |
+| `run_nano_banana_3.py` | Runs the 5 photos (dry run unless `--run`; `--keep-framing` runs the A09 follow-up) |
+| `analyze_nano_banana_3.py` | Transparency, pixel fidelity, exact-match rate, hidden RGB under transparent pixels, file size, and cost |
+| `previews/nano_banana_3/`, `previews/nano_banana_3_framing/` | The outputs, resized to 1024 px WebP |
+| `results/nano_banana_3_*` | Per-image measurements, summary, and each response's timing and token usage |
+
+Full-size outputs, exactly as returned, are in the [v1.1 release](../../releases/tag/v1.1).
 
 ## Gallery
 
