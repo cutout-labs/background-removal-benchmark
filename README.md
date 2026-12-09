@@ -42,7 +42,7 @@ Write-up: [Nano Banana 3 transparent backgrounds vs. background removal: 5 photo
 | `previews/nano_banana_3/`, `previews/nano_banana_3_framing/` | The outputs, resized to 1024 px WebP |
 | `results/nano_banana_3_*` | Per-image measurements, summary, and each response's timing and token usage |
 
-The full-size outputs aren't published yet; the previews above are the same images resized.
+Full-size outputs, exactly as returned, are in the [v1.1 release](../../releases/tag/v1.1).
 
 ## Gallery
 
